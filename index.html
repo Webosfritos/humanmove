@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Human Move Uploader</title>
+<style>
+  :root { --ink: #1d1b18; --muted: #5f5a52; --gold: #b8892f; --paper: #faf7f1; --line: #e4ddcf; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 72px; }
+  .mark { width: 40px; height: 40px; border-radius: 8px; background: var(--ink);
+          display: grid; place-items: center; color: var(--gold); font-size: 24px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 20px 0 8px; font-weight: 600; }
+  .lede { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; font-weight: 600; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 20px; margin: 0 0 12px; }
+  a { color: var(--ink); text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">&#9822;</div>
+  <h1>The Human Move Uploader</h1>
+  <p class="lede">A private tool for one YouTube channel: <a href="https://www.youtube.com/@HumanMoveChess">The Human Move</a>, which tells famous chess games as stories.</p>
+
+  <h2>What it does</h2>
+  <p>The channel's owner uses this tool to upload the channel's own finished videos to YouTube through the YouTube Data API. It does three things:</p>
+  <ul>
+    <li>uploads a video file with its title, description and tags;</li>
+    <li>lists the channel's own videos, so the same video is never uploaded twice;</li>
+    <li>sets the publish time of a video that the channel's owner has approved.</li>
+  </ul>
+  <p>It works only with The Human Move channel and refuses any other account. It is not offered to the public, and nobody else can sign in to it.</p>
+
+  <h2>Data and privacy</h2>
+  <p>The tool keeps its Google sign-in on the owner's own computer and sends nothing to anyone else. The <a href="privacy.html">privacy policy</a> sets out what it reads, what it stores and how to remove access.</p>
+
+  <footer>
+    The Human Move · <a href="privacy.html">Privacy policy</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>
